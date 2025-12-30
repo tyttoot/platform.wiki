@@ -51,4 +51,4 @@ Welcome to the TYT Platform documentation! This wiki is auto-generated from the 
 ## 🔗 Links
 
 - [GitHub Repository](https://github.com/tyttoot/platform)
-- [Doc Site (Live)](http://localhost:8080/projects/doc-site/www/index.html)
+- [Doc Site (Live)](https://tyttoot.github.io/platform/)
